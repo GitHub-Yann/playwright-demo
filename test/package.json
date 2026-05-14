@@ -1,0 +1,18 @@
+{
+  "name": "agent-gateway-e2e-runner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "e2e": "playwright test",
+    "e2e:headed": "playwright test --headed",
+    "e2e:ui": "playwright test --ui",
+    "e2e:agent-gateway": "node ./scripts/run-agent-gateway-e2e.cjs",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "wait-on": "^8.0.1",
+    "tree-kill": "^1.2.2"
+  }
+}
